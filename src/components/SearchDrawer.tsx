@@ -11,7 +11,7 @@ interface SearchResult {
 }
 
 const QUICK_ENTRIES: SearchResult[] = [
-  { url: '/jichang-tuijian/', title: '机场推荐：品牌、套餐与使用需求的完整选择指南', excerpt: '核心专题一 · 6家重点推广品牌参数对比、预算筛选与避坑方法。' },
+  { url: '/jichang-tuijian/', title: '机场推荐：品牌、套餐与使用需求的完整选择指南', excerpt: '核心专题一 · 重点推广品牌参数对比、预算筛选与避坑方法。' },
   { url: '/tizi-tuijian/', title: '梯子推荐：从入门选择到客户端使用的完整指南', excerpt: '核心专题二 · 电脑梯子、手机梯子、VPN区别与客户端配置。' },
   { url: '/ai-jiaocheng/chatgpt-xinshou-jiaocheng/', title: 'ChatGPT新手教程：注册、基础使用与常见问题', excerpt: 'AI使用教程 · 从零掌握对话、提示词与文件分析。' },
   { url: '/troubleshooting/lianshang-dabukai-wangye/', title: '机场连上了但打不开网页怎么办？', excerpt: '故障排查 · 系统代理、TUN模式与DNS冲突分步诊断。' },

@@ -24,7 +24,7 @@ export function SiteFooter() {
               <li><Link href="/jichang-paihang/">机场排行榜</Link></li>
               <li><Link href="/jichang-daquan/">机场大全与导航</Link></li>
               <li><Link href="/brands/">29家品牌档案库</Link></li>
-              <li><Link href="/reviews/">6家重点品牌评测</Link></li>
+              <li><Link href="/reviews/">重点品牌深度评测</Link></li>
             </ul>
           </div>
 

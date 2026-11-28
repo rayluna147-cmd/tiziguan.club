@@ -30,7 +30,7 @@ export default function Page() {
           机场排行榜：按预算、月流量与单价透明排序
         </h1>
         <p style={{ maxWidth: '800px', margin: 0 }}>
-          默认展示 6 家重点推广品牌的编辑推荐顺序；你可以随时点击下方按钮按月付价格、总流量或每 GB 成本重新排序。{SITE.affiliateDisclosure}
+          默认展示重点推广品牌的编辑推荐顺序；你可以随时点击下方按钮按月付价格、总流量或每 GB 成本重新排序。{SITE.affiliateDisclosure}
         </p>
       </header>
       <BrandComparisonFilter brands={priority} />

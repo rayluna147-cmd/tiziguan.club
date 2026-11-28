@@ -24,7 +24,7 @@ export default function Page() {
           机场大全与品牌导航（29 家建档名录）
         </h1>
         <p style={{ maxWidth: '800px', margin: 0 }}>
-          本目录收录全部 29 家建档机场品牌。有最新明确推广链接的 6 家重点品牌已标注推广入口；其余 23 家保留纯档案页，绝不伪造官方入口或备用网址。
+          本目录收录全部建档机场品牌。有最新明确推广链接的重点品牌已标注推广入口；其余品牌保留纯档案页，绝不伪造官方入口或备用网址。
         </p>
       </header>
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: '14px' }}>

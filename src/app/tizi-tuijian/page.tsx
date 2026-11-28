@@ -151,7 +151,7 @@ export default function TiziTuijianPage() {
         <h2>四、当前重点关注的月付服务清单（编辑推荐参考）</h2>
         <div className="affiliate-disclosure">{SITE.affiliateDisclosure}</div>
         <p>
-          以下为梯子馆当前已核对2026年11月28日最新价格与优惠码的 6 家月付候选品牌。更完整的筛选器与 29 家品牌档案请前往 <Link href="/jichang-tuijian/">机场推荐核心页</Link> 或 <Link href="/brands/">品牌档案库</Link>。
+          以下为梯子馆当前已核对最新价格与优惠码的重点月付候选品牌（持续更新）。更完整的筛选器与全站品牌档案请前往 <Link href="/jichang-tuijian/">机场推荐核心页</Link> 或 <Link href="/brands/">品牌档案库</Link>。
         </p>
         <table>
           <thead>

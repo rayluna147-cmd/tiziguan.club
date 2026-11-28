@@ -42,7 +42,7 @@ export default function HomePage() {
                 </span>
                 <h2 className={`${styles.pillarTitle} ink-misreg`}>机场推荐</h2>
                 <p className={styles.pillarDesc}>
-                  面向有明确流量、预算与线路需求的中文用户：完整收录 6 家重点推广品牌参数对比、29 家品牌档案索引、月付/年付单价拆解与跑路避坑核查清单。
+                  面向有明确流量、预算与线路需求的中文用户：完整收录重点推广品牌参数对比、全站品牌档案索引、月付/年付单价拆解与跑路避坑核查清单。
                 </p>
                 <div className={styles.pillarTags}>
                   <span className={styles.tag}>机场排行</span>

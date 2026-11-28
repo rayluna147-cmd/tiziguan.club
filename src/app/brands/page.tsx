@@ -6,7 +6,7 @@ import { buildBreadcrumbJsonLd, canonicalUrl, SITE } from '@/lib/site';
 export const metadata: Metadata = {
   title: '29家机场品牌档案库：价格、优惠码与核实状态索引｜梯子馆',
   description:
-    '梯子馆完整收录 29 家机场品牌档案：包含光年梯、极连云、快狸、速界、边缘节点、可信云 6 家重点推广品牌及 23 家纯建档品牌。',
+    '梯子馆完整收录机场品牌档案库：包含已核对最新价格与推广入口的重点品牌，以及持续扩充中的建档品牌。',
   alternates: { canonical: canonicalUrl('/brands/') },
 };
 
@@ -38,7 +38,7 @@ export default function BrandsPage() {
 
       <div className="affiliate-disclosure">{SITE.affiliateDisclosure}</div>
 
-      <h2 style={{ marginTop: '32px' }}>一、重点推广品牌（6家已核对最新价格与推广入口）</h2>
+      <h2 style={{ marginTop: '32px' }}>一、重点推广品牌（已核对最新价格与推广入口）</h2>
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: '18px', marginBottom: '40px' }}>
         {priority.map((b) => {
           const p = b.plans[0];
