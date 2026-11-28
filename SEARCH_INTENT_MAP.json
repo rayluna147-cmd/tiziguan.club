@@ -1,0 +1,60 @@
+{
+  "updatedAt": "2026-11-28",
+  "intents": {
+    "商业选型（机场方向）": [
+      "/jichang-tuijian/",
+      "/jichang-paihang/",
+      "/jichang-daquan/",
+      "/reviews/",
+      "/pricing/"
+    ],
+    "商业选型（梯子方向）": [
+      "/tizi-tuijian/",
+      "/tizi-baike/",
+      "/clients/"
+    ],
+    "品牌核查与评测": [
+      "/brands/guangnianti/",
+      "/brands/jilianyun/",
+      "/brands/kuaili/",
+      "/brands/sujie/",
+      "/brands/edgenova/",
+      "/brands/kexinyun/",
+      "/brands/firefly/",
+      "/brands/weifeng-wangluo/",
+      "/brands/wuyou-lianjie/",
+      "/brands/shanyue/",
+      "/brands/lingmao-civet/",
+      "/brands/kuajieyun/",
+      "/brands/feimaoyun/",
+      "/brands/v2yun/",
+      "/brands/u1s1/",
+      "/brands/guangsuyun/",
+      "/brands/sogoyun/",
+      "/brands/xingdaomeng/",
+      "/brands/ermaoyun/",
+      "/brands/yifanyun/",
+      "/brands/muguang-jiasu/",
+      "/brands/quanqiuyun/",
+      "/brands/yinxingren/",
+      "/brands/dalaoyun/",
+      "/brands/yuzhouyun/",
+      "/brands/flyv/",
+      "/brands/laddercloud/",
+      "/brands/wavenet/",
+      "/brands/lingdongyun/"
+    ],
+    "AI工具学习与效率": [
+      "/ai-jiaocheng/"
+    ],
+    "技术原理与网络科普": [
+      "/jichang-baike/",
+      "/network-knowledge/",
+      "/compare/"
+    ],
+    "客户端安装与故障排查": [
+      "/clients/",
+      "/troubleshooting/"
+    ]
+  }
+}

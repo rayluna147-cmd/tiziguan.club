@@ -1,0 +1,54 @@
+{
+  "updatedAt": "2026-11-28",
+  "clusters": [
+    {
+      "id": "jichang-tuijian",
+      "name": "机场推荐专题",
+      "pillarUrl": "/jichang-tuijian/",
+      "priority": "P0（核心一）",
+      "hubs": [
+        "/jichang-paihang/",
+        "/jichang-daquan/",
+        "/brands/",
+        "/reviews/",
+        "/pricing/"
+      ],
+      "supportSections": [
+        "/jichang-baike/",
+        "/network-knowledge/",
+        "/compare/"
+      ]
+    },
+    {
+      "id": "tizi-tuijian",
+      "name": "梯子推荐专题",
+      "pillarUrl": "/tizi-tuijian/",
+      "priority": "P0（核心二）",
+      "hubs": [
+        "/tizi-baike/",
+        "/clients/",
+        "/clients/windows/",
+        "/clients/macos/",
+        "/clients/android/",
+        "/clients/ios/",
+        "/troubleshooting/"
+      ],
+      "supportSections": [
+        "/compare/",
+        "/pricing/"
+      ]
+    },
+    {
+      "id": "ai-jiaocheng",
+      "name": "AI使用教程专题",
+      "pillarUrl": "/ai-jiaocheng/",
+      "priority": "P1（独立流量入口）",
+      "hubs": [
+        "/ai-jiaocheng/"
+      ],
+      "supportSections": [
+        "/jichang-baike/jichang-liumeiti-ai/"
+      ]
+    }
+  ]
+}

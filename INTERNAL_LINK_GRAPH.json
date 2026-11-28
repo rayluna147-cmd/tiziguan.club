@@ -1,0 +1,65 @@
+{
+  "updatedAt": "2026-11-28",
+  "rules": [
+    "首页向 /jichang-tuijian/ 与 /tizi-tuijian/ 提供完全同等面积、同等级别的核心入口",
+    "机场推荐页链接机场排行、机场大全、6家重点品牌评测、套餐价格研究与机场百科",
+    "梯子推荐页链接梯子百科、四大平台客户端指南、故障排查中心与对比中心",
+    "AI教程保持独立搜索价值，仅在涉及访问环境时自然链接至 /jichang-baike/jichang-liumeiti-ai/",
+    "客户端教程与故障排查互链；品牌档案页链接深度评测；深度评测链接套餐比较与价格页"
+  ],
+  "edges": [
+    {
+      "from": "/",
+      "to": [
+        "/jichang-tuijian/",
+        "/tizi-tuijian/",
+        "/jichang-baike/",
+        "/ai-jiaocheng/",
+        "/clients/",
+        "/troubleshooting/",
+        "/brands/",
+        "/pricing/",
+        "/network-knowledge/",
+        "/journal/"
+      ]
+    },
+    {
+      "from": "/jichang-tuijian/",
+      "to": [
+        "/jichang-paihang/",
+        "/jichang-daquan/",
+        "/pricing/",
+        "/reviews/guangnianti/",
+        "/reviews/jilianyun/",
+        "/reviews/kuaili/",
+        "/reviews/sujie/",
+        "/reviews/edgenova/",
+        "/reviews/kexinyun/",
+        "/jichang-baike/jichang-paolu-panduan/"
+      ]
+    },
+    {
+      "from": "/tizi-tuijian/",
+      "to": [
+        "/tizi-baike/diannao-tizi-zhinan/",
+        "/tizi-baike/shouji-tizi-zhinan/",
+        "/tizi-baike/mianfei-tizi-fengxian/",
+        "/clients/windows/",
+        "/clients/macos/",
+        "/clients/android/",
+        "/clients/ios/",
+        "/compare/jichang-vs-vpn/",
+        "/troubleshooting/"
+      ]
+    },
+    {
+      "from": "/ai-jiaocheng/",
+      "to": [
+        "/ai-jiaocheng/chatgpt-xinshou-jiaocheng/",
+        "/ai-jiaocheng/claude-xinshou-jiaocheng/",
+        "/ai-jiaocheng/gemini-xinshou-jiaocheng/",
+        "/jichang-baike/jichang-liumeiti-ai/"
+      ]
+    }
+  ]
+}

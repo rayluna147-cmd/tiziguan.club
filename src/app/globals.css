@@ -1,0 +1,373 @@
+/* ==========================================================================
+   THE XEROX INTERNET FIELD GUIDE — TIZIGUAN.CLUB
+   Independent Print Publication Design System (Risograph / Xerox / Swiss Grid)
+   ========================================================================== */
+
+:root {
+  --paper-cream: #F0EBDD;
+  --paper-light: #F7F4EC;
+  --paper-gray: #D7D2C6;
+  --xerox-black: #171715;
+  --ink-black: #292722;
+  --riso-red: #E74632;
+  --riso-blue: #345CFF;
+  --highlighter: #D5FF55;
+
+  --font-sans: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Noto Serif SC", "Songti SC", "STSong", "SimSun", Georgia, serif;
+  --font-mono: "JetBrains Mono", "Fira Code", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+
+  --border-thin: 1px solid var(--xerox-black);
+  --border-thick: 2px solid var(--xerox-black);
+  --border-dashed: 1px dashed rgba(23, 23, 21, 0.45);
+  --shadow-print: 4px 4px 0 var(--xerox-black);
+  --shadow-riso: 3px 3px 0 var(--riso-red), -2px -2px 0 var(--riso-blue);
+
+  --container-max: 1320px;
+  --reading-max: 760px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--paper-cream);
+  color: var(--ink-black);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.75;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--paper-cream);
+  color: var(--ink-black);
+  overflow-x: hidden;
+  position: relative;
+  /* Subtle Xerox paper grain & registration dot grid */
+  background-image:
+    radial-gradient(rgba(23, 23, 21, 0.06) 1px, transparent 0),
+    repeating-linear-gradient(
+      0deg,
+      rgba(23, 23, 21, 0.015) 0px,
+      rgba(23, 23, 21, 0.015) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+  background-size: 24px 24px, 100% 4px;
+}
+
+/* Binder punch holes along the left edge on wide viewports */
+@media (min-width: 1400px) {
+  body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 10px;
+    bottom: 0;
+    width: 18px;
+    pointer-events: none;
+    z-index: 40;
+    background-image: radial-gradient(circle at 9px 48px, var(--paper-gray) 6px, var(--xerox-black) 6.5px, var(--xerox-black) 7.5px, transparent 8px);
+    background-size: 18px 96px;
+    opacity: 0.55;
+  }
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ==========================================================================
+   Typography & Editorial Hierarchy
+   ========================================================================== */
+h1, h2, h3, h4 {
+  color: var(--xerox-black);
+  font-weight: 900;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
+  margin-top: 0;
+}
+
+.mono-label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.editorial-note {
+  font-family: var(--font-serif);
+  color: var(--riso-red);
+  font-style: italic;
+  font-size: 0.9rem;
+}
+
+/* Ink Misregistration Hover Effect */
+.ink-misreg {
+  position: relative;
+  display: inline-block;
+  transition: transform 0.18s ease;
+}
+
+.ink-misreg:hover {
+  text-shadow:
+    -2px 0 0 rgba(231, 70, 50, 0.85),
+    2px 0 0 rgba(52, 92, 255, 0.85);
+}
+
+/* Highlighter mark */
+.mark-highlight {
+  background: linear-gradient(180deg, transparent 42%, var(--highlighter) 42%, var(--highlighter) 92%, transparent 92%);
+  padding: 0 4px;
+}
+
+/* Stamp Button */
+.stamp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 20px;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.875rem;
+  letter-spacing: 0.04em;
+  border: 2px solid var(--xerox-black);
+  background: var(--paper-light);
+  color: var(--xerox-black);
+  box-shadow: 3px 3px 0 var(--xerox-black);
+  cursor: pointer;
+  transition: transform 0.12s cubic-bezier(0.2, 0, 0, 1), box-shadow 0.12s ease, background-color 0.12s ease;
+}
+
+.stamp-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 var(--xerox-black);
+}
+
+.stamp-btn:active {
+  transform: translate(2px, 2px) rotate(-1deg);
+  box-shadow: 1px 1px 0 var(--xerox-black);
+}
+
+.stamp-btn-red {
+  background: var(--riso-red);
+  color: #FFFDF8;
+  border-color: var(--xerox-black);
+}
+
+.stamp-btn-blue {
+  background: var(--riso-blue);
+  color: #FFFDF8;
+  border-color: var(--xerox-black);
+}
+
+.stamp-btn-black {
+  background: var(--xerox-black);
+  color: var(--paper-cream);
+}
+
+/* Crop marks container */
+.crop-box {
+  position: relative;
+  border: var(--border-thick);
+  background: var(--paper-light);
+}
+
+.crop-box::before,
+.crop-box::after {
+  content: "+";
+  position: absolute;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 1;
+  color: var(--xerox-black);
+  pointer-events: none;
+}
+
+.crop-box::before {
+  top: -10px;
+  left: -10px;
+}
+
+.crop-box::after {
+  bottom: -10px;
+  right: -10px;
+}
+
+/* Halftone texture block */
+.halftone-bg {
+  background-image: radial-gradient(var(--xerox-black) 1.2px, transparent 1.2px);
+  background-size: 6px 6px;
+}
+
+/* Torn edge divider */
+.torn-divider {
+  width: 100%;
+  height: 14px;
+  background-image: linear-gradient(135deg, var(--xerox-black) 25%, transparent 25%),
+    linear-gradient(225deg, var(--xerox-black) 25%, transparent 25%);
+  background-position: 0 0;
+  background-size: 16px 16px;
+  opacity: 0.15;
+  margin: 32px 0;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding: 0 36px;
+  }
+}
+
+/* ==========================================================================
+   Long-form Editorial Prose (Readable, Swiss Magazine Grade)
+   ========================================================================== */
+.prose {
+  max-width: var(--reading-max);
+  font-size: 1.05rem;
+  line-height: 1.9;
+  color: var(--ink-black);
+}
+
+.prose h2 {
+  font-size: 1.65rem;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 2px solid var(--xerox-black);
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.prose h3 {
+  font-size: 1.25rem;
+  margin-top: 1.8rem;
+  margin-bottom: 0.75rem;
+  color: var(--xerox-black);
+}
+
+.prose p {
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+}
+
+.prose ul,
+.prose ol {
+  margin-top: 0;
+  margin-bottom: 1.4rem;
+  padding-left: 1.5rem;
+}
+
+.prose li {
+  margin-bottom: 0.5rem;
+}
+
+.prose blockquote {
+  margin: 1.6rem 0;
+  padding: 16px 20px;
+  border-left: 4px solid var(--riso-red);
+  background: rgba(215, 210, 198, 0.4);
+  font-family: var(--font-serif);
+}
+
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.8rem 0;
+  font-size: 0.92rem;
+  background: var(--paper-light);
+  border: 2px solid var(--xerox-black);
+}
+
+.prose th,
+.prose td {
+  border: 1px solid var(--xerox-black);
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.prose th {
+  background: var(--xerox-black);
+  color: var(--paper-cream);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+}
+
+.prose code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  background: var(--paper-gray);
+  padding: 2px 6px;
+  border: 1px solid rgba(23, 23, 21, 0.25);
+}
+
+.prose pre {
+  background: var(--xerox-black);
+  color: var(--paper-cream);
+  padding: 16px;
+  overflow-x: auto;
+  border: 2px solid var(--xerox-black);
+}
+
+.prose pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: inherit;
+}
+
+.prose a {
+  color: var(--riso-blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 600;
+}
+
+.prose a:hover {
+  color: var(--riso-red);
+}
+
+/* Affiliate Disclosure Banner */
+.affiliate-disclosure {
+  border: 1px dashed var(--xerox-black);
+  background: rgba(213, 255, 85, 0.22);
+  padding: 12px 16px;
+  font-size: 0.86rem;
+  line-height: 1.6;
+  margin: 16px 0;
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

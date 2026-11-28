@@ -1,0 +1,377 @@
+/* ==========================================================================
+   HOMEPAGE — THE XEROX INTERNET FIELD GUIDE (ISSUE 001)
+   ========================================================================== */
+
+.coverSection {
+  padding: 28px 0 48px;
+  border-bottom: 3px solid var(--xerox-black);
+}
+
+.coverMetaBar {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  border-top: 2px solid var(--xerox-black);
+  border-bottom: 2px solid var(--xerox-black);
+  padding: 10px 0;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+@media (min-width: 768px) {
+  .coverMetaBar {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.coverMasthead {
+  padding: 32px 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.megaTitle {
+  font-size: clamp(3.4rem, 10vw, 7.6rem);
+  line-height: 0.96;
+  letter-spacing: -0.04em;
+  margin: 0;
+  color: var(--xerox-black);
+}
+
+.subDeck {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px dashed var(--xerox-black);
+  padding-top: 14px;
+}
+
+.subTitle {
+  font-size: clamp(1.15rem, 2.2vw, 1.65rem);
+  font-weight: 800;
+  margin: 0;
+}
+
+/* Dual Core Overlapping Printed Covers (Equal Visual Weight & Area) */
+.dualCoverGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+@media (min-width: 900px) {
+  .dualCoverGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+  }
+}
+
+.pillarCover {
+  position: relative;
+  border: 2.5px solid var(--xerox-black);
+  background: var(--paper-light);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 310px;
+  box-shadow: 6px 6px 0 var(--xerox-black);
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.pillarCover:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 9px 9px 0 var(--xerox-black);
+}
+
+.pillarRed {
+  background:
+    linear-gradient(135deg, rgba(231, 70, 50, 0.12) 0%, transparent 55%),
+    var(--paper-light);
+}
+
+.pillarBlue {
+  background:
+    linear-gradient(135deg, rgba(52, 92, 255, 0.12) 0%, transparent 55%),
+    var(--paper-light);
+}
+
+.pillarStamp {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border: 1.5px solid var(--xerox-black);
+  margin-bottom: 14px;
+}
+
+.pillarStampRed {
+  background: var(--riso-red);
+  color: #fffdf8;
+}
+
+.pillarStampBlue {
+  background: var(--riso-blue);
+  color: #fffdf8;
+}
+
+.pillarTitle {
+  font-size: clamp(2rem, 3.6vw, 2.8rem);
+  margin: 0 0 12px;
+}
+
+.pillarDesc {
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: #36332c;
+  margin: 0 0 20px;
+}
+
+.pillarTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.tag {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  padding: 3px 8px;
+  border: 1px solid var(--xerox-black);
+  background: var(--paper-cream);
+}
+
+/* Section Headers */
+.sectionBlock {
+  padding: 52px 0;
+  border-bottom: 2px solid var(--xerox-black);
+}
+
+.sectionHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 2px solid var(--xerox-black);
+  padding-bottom: 12px;
+  margin-bottom: 28px;
+}
+
+.sectionCode {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--riso-red);
+}
+
+.sectionTitle {
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  margin: 0;
+}
+
+/* 02 THE INDEX — Printed Table of Contents */
+.indexGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  border-top: 1.5px solid var(--xerox-black);
+}
+
+@media (min-width: 768px) {
+  .indexGrid {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 36px;
+  }
+}
+
+.indexRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 8px;
+  border-bottom: 1px dashed var(--xerox-black);
+  transition: background-color 0.12s ease;
+}
+
+.indexRow:hover {
+  background: var(--highlighter);
+}
+
+.indexLeft {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.indexNum {
+  font-family: var(--font-mono);
+  font-weight: 800;
+  color: var(--riso-red);
+  font-size: 0.9rem;
+}
+
+.indexName {
+  font-weight: 800;
+  font-size: 1.08rem;
+}
+
+.indexSub {
+  font-size: 0.84rem;
+  color: #555248;
+}
+
+.indexPage {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* 03 FEATURED STORIES — Asymmetric Editorial Spread */
+.featuredSpread {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 960px) {
+  .featuredSpread {
+    grid-template-columns: 1.35fr 1fr;
+  }
+}
+
+.leadStory {
+  border: 2.5px solid var(--xerox-black);
+  background: var(--xerox-black);
+  color: var(--paper-cream);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.leadStory h3 {
+  color: var(--paper-cream);
+  font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+  margin: 12px 0;
+}
+
+.leadStory p {
+  color: var(--paper-gray);
+}
+
+.sideStories {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.sideStoryCard {
+  border: 2px solid var(--xerox-black);
+  background: var(--paper-light);
+  padding: 18px 20px;
+  box-shadow: 4px 4px 0 var(--xerox-black);
+}
+
+/* 04 THE BRAND FILES — Archive Strips */
+.brandStripList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.brandStrip {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  align-items: center;
+  padding: 16px 20px;
+  border: 2px solid var(--xerox-black);
+  background: var(--paper-light);
+}
+
+@media (min-width: 900px) {
+  .brandStrip {
+    grid-template-columns: 90px 1.1fr 1fr 120px 220px;
+  }
+}
+
+/* 05 AI FIELD NOTES */
+.aiGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 900px) {
+  .aiGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.aiColumn {
+  border: 2px solid var(--xerox-black);
+  background: var(--paper-light);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* 06 TROUBLESHOOTING DESK */
+.troubleGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+@media (min-width: 768px) {
+  .troubleGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.troubleItem {
+  border: 1.5px solid var(--xerox-black);
+  background: var(--paper-cream);
+  padding: 16px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.troubleItem:hover {
+  background: var(--paper-light);
+  box-shadow: 3px 3px 0 var(--xerox-black);
+}
+
+/* 07 LATEST PUBLICATIONS */
+.pubGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+@media (min-width: 768px) {
+  .pubGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.pubCard {
+  border-top: 2px solid var(--xerox-black);
+  padding-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}

@@ -1,0 +1,587 @@
+{
+  "domain": "https://tiziguan.club",
+  "updatedAt": "2026-11-28",
+  "totalPublicPages": 116,
+  "urls": [
+    {
+      "path": "/about/",
+      "canonical": "https://tiziguan.club/about/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/ai-jiaocheng/ai-gongju-tuijian-yinsi/",
+      "canonical": "https://tiziguan.club/ai-jiaocheng/ai-gongju-tuijian-yinsi/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/ai-jiaocheng/chatgpt-bangong-biancheng/",
+      "canonical": "https://tiziguan.club/ai-jiaocheng/chatgpt-bangong-biancheng/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/ai-jiaocheng/chatgpt-tishici-rumen/",
+      "canonical": "https://tiziguan.club/ai-jiaocheng/chatgpt-tishici-rumen/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/ai-jiaocheng/chatgpt-wenjian-shuju/",
+      "canonical": "https://tiziguan.club/ai-jiaocheng/chatgpt-wenjian-shuju/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/ai-jiaocheng/chatgpt-xinshou-jiaocheng/",
+      "canonical": "https://tiziguan.club/ai-jiaocheng/chatgpt-xinshou-jiaocheng/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/ai-jiaocheng/claude-daima-gongzuoliu/",
+      "canonical": "https://tiziguan.club/ai-jiaocheng/claude-daima-gongzuoliu/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/ai-jiaocheng/claude-vs-chatgpt/",
+      "canonical": "https://tiziguan.club/ai-jiaocheng/claude-vs-chatgpt/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/ai-jiaocheng/claude-xinshou-jiaocheng/",
+      "canonical": "https://tiziguan.club/ai-jiaocheng/claude-xinshou-jiaocheng/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/ai-jiaocheng/gemini-vs-chatgpt/",
+      "canonical": "https://tiziguan.club/ai-jiaocheng/gemini-vs-chatgpt/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/ai-jiaocheng/gemini-xinshou-jiaocheng/",
+      "canonical": "https://tiziguan.club/ai-jiaocheng/gemini-xinshou-jiaocheng/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/ai-jiaocheng/",
+      "canonical": "https://tiziguan.club/ai-jiaocheng/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/dalaoyun/",
+      "canonical": "https://tiziguan.club/brands/dalaoyun/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/edgenova/",
+      "canonical": "https://tiziguan.club/brands/edgenova/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/ermaoyun/",
+      "canonical": "https://tiziguan.club/brands/ermaoyun/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/feimaoyun/",
+      "canonical": "https://tiziguan.club/brands/feimaoyun/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/firefly/",
+      "canonical": "https://tiziguan.club/brands/firefly/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/flyv/",
+      "canonical": "https://tiziguan.club/brands/flyv/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/guangnianti/",
+      "canonical": "https://tiziguan.club/brands/guangnianti/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/guangsuyun/",
+      "canonical": "https://tiziguan.club/brands/guangsuyun/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/",
+      "canonical": "https://tiziguan.club/brands/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/jilianyun/",
+      "canonical": "https://tiziguan.club/brands/jilianyun/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/kexinyun/",
+      "canonical": "https://tiziguan.club/brands/kexinyun/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/kuaili/",
+      "canonical": "https://tiziguan.club/brands/kuaili/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/kuajieyun/",
+      "canonical": "https://tiziguan.club/brands/kuajieyun/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/laddercloud/",
+      "canonical": "https://tiziguan.club/brands/laddercloud/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/lingdongyun/",
+      "canonical": "https://tiziguan.club/brands/lingdongyun/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/lingmao-civet/",
+      "canonical": "https://tiziguan.club/brands/lingmao-civet/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/muguang-jiasu/",
+      "canonical": "https://tiziguan.club/brands/muguang-jiasu/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/quanqiuyun/",
+      "canonical": "https://tiziguan.club/brands/quanqiuyun/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/shanyue/",
+      "canonical": "https://tiziguan.club/brands/shanyue/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/sogoyun/",
+      "canonical": "https://tiziguan.club/brands/sogoyun/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/sujie/",
+      "canonical": "https://tiziguan.club/brands/sujie/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/u1s1/",
+      "canonical": "https://tiziguan.club/brands/u1s1/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/v2yun/",
+      "canonical": "https://tiziguan.club/brands/v2yun/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/wavenet/",
+      "canonical": "https://tiziguan.club/brands/wavenet/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/weifeng-wangluo/",
+      "canonical": "https://tiziguan.club/brands/weifeng-wangluo/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/wuyou-lianjie/",
+      "canonical": "https://tiziguan.club/brands/wuyou-lianjie/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/xingdaomeng/",
+      "canonical": "https://tiziguan.club/brands/xingdaomeng/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/yifanyun/",
+      "canonical": "https://tiziguan.club/brands/yifanyun/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/yinxingren/",
+      "canonical": "https://tiziguan.club/brands/yinxingren/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/brands/yuzhouyun/",
+      "canonical": "https://tiziguan.club/brands/yuzhouyun/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/clients/android/",
+      "canonical": "https://tiziguan.club/clients/android/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/clients/clash-verge-jiaocheng/",
+      "canonical": "https://tiziguan.club/clients/clash-verge-jiaocheng/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/clients/",
+      "canonical": "https://tiziguan.club/clients/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/clients/ios/",
+      "canonical": "https://tiziguan.club/clients/ios/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/clients/macos/",
+      "canonical": "https://tiziguan.club/clients/macos/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/clients/quantumult-x-stash/",
+      "canonical": "https://tiziguan.club/clients/quantumult-x-stash/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/clients/shadowrocket-jiaocheng/",
+      "canonical": "https://tiziguan.club/clients/shadowrocket-jiaocheng/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/clients/sing-box-jiaocheng/",
+      "canonical": "https://tiziguan.club/clients/sing-box-jiaocheng/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/clients/v2rayn-jiaocheng/",
+      "canonical": "https://tiziguan.club/clients/v2rayn-jiaocheng/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/clients/v2rayng-jiaocheng/",
+      "canonical": "https://tiziguan.club/clients/v2rayng-jiaocheng/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/clients/windows/",
+      "canonical": "https://tiziguan.club/clients/windows/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/clients/xieyi-ss-v2ray-trojan/",
+      "canonical": "https://tiziguan.club/clients/xieyi-ss-v2ray-trojan/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/compare/guangnianti-vs-jilianyun/",
+      "canonical": "https://tiziguan.club/compare/guangnianti-vs-jilianyun/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/compare/",
+      "canonical": "https://tiziguan.club/compare/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/compare/jichang-vs-vpn/",
+      "canonical": "https://tiziguan.club/compare/jichang-vs-vpn/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/compare/jichang-vs-vps/",
+      "canonical": "https://tiziguan.club/compare/jichang-vs-vps/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/compare/kuaili-vs-sujie-vs-kexinyun/",
+      "canonical": "https://tiziguan.club/compare/kuaili-vs-sujie-vs-kexinyun/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/contact/",
+      "canonical": "https://tiziguan.club/contact/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/disclosure/",
+      "canonical": "https://tiziguan.club/disclosure/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/",
+      "canonical": "https://tiziguan.club/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/jichang-baike/",
+      "canonical": "https://tiziguan.club/jichang-baike/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/jichang-baike/jichang-cesu-fangfa/",
+      "canonical": "https://tiziguan.club/jichang-baike/jichang-cesu-fangfa/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/jichang-baike/jichang-dingyue-lianjie/",
+      "canonical": "https://tiziguan.club/jichang-baike/jichang-dingyue-lianjie/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/jichang-baike/jichang-jiedian-beilv/",
+      "canonical": "https://tiziguan.club/jichang-baike/jichang-jiedian-beilv/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/jichang-baike/jichang-liumeiti-ai/",
+      "canonical": "https://tiziguan.club/jichang-baike/jichang-liumeiti-ai/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/jichang-baike/jichang-paolu-panduan/",
+      "canonical": "https://tiziguan.club/jichang-baike/jichang-paolu-panduan/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/jichang-baike/jichang-shebei-xianzhi/",
+      "canonical": "https://tiziguan.club/jichang-baike/jichang-shebei-xianzhi/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/jichang-baike/jichang-shenji-yinsi/",
+      "canonical": "https://tiziguan.club/jichang-baike/jichang-shenji-yinsi/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/jichang-baike/jichang-shi-shenme/",
+      "canonical": "https://tiziguan.club/jichang-baike/jichang-shi-shenme/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/jichang-baike/jichang-shuyu-daquan/",
+      "canonical": "https://tiziguan.club/jichang-baike/jichang-shuyu-daquan/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/jichang-baike/jichang-waimao-bangong/",
+      "canonical": "https://tiziguan.club/jichang-baike/jichang-waimao-bangong/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/jichang-daquan/",
+      "canonical": "https://tiziguan.club/jichang-daquan/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/jichang-paihang/",
+      "canonical": "https://tiziguan.club/jichang-paihang/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/jichang-tuijian/",
+      "canonical": "https://tiziguan.club/jichang-tuijian/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/journal/2026-ai-and-network-workflow/",
+      "canonical": "https://tiziguan.club/journal/2026-ai-and-network-workflow/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/journal/how-to-read-brand-archive/",
+      "canonical": "https://tiziguan.club/journal/how-to-read-brand-archive/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/journal/",
+      "canonical": "https://tiziguan.club/journal/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/journal/issue-001-editorial-manifesto/",
+      "canonical": "https://tiziguan.club/journal/issue-001-editorial-manifesto/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/methodology/",
+      "canonical": "https://tiziguan.club/methodology/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/network-knowledge/bgp-zhongzhuan-zhilian/",
+      "canonical": "https://tiziguan.club/network-knowledge/bgp-zhongzhuan-zhilian/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/network-knowledge/dns-yanchi-diubao/",
+      "canonical": "https://tiziguan.club/network-knowledge/dns-yanchi-diubao/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/network-knowledge/",
+      "canonical": "https://tiziguan.club/network-knowledge/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/network-knowledge/iplc-iepl-zhuanxian/",
+      "canonical": "https://tiziguan.club/network-knowledge/iplc-iepl-zhuanxian/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/network-knowledge/yuansheng-jiakuan-zhuzhai-ip/",
+      "canonical": "https://tiziguan.club/network-knowledge/yuansheng-jiakuan-zhuzhai-ip/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/pricing/",
+      "canonical": "https://tiziguan.club/pricing/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/pricing/liuliangbao-chongzhi/",
+      "canonical": "https://tiziguan.club/pricing/liuliangbao-chongzhi/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/pricing/pianyi-gaoxingjiabi/",
+      "canonical": "https://tiziguan.club/pricing/pianyi-gaoxingjiabi/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/pricing/youhuima-shiyong/",
+      "canonical": "https://tiziguan.club/pricing/youhuima-shiyong/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/pricing/yuefu-jifu-nianfu/",
+      "canonical": "https://tiziguan.club/pricing/yuefu-jifu-nianfu/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/privacy/",
+      "canonical": "https://tiziguan.club/privacy/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/reviews/edgenova/",
+      "canonical": "https://tiziguan.club/reviews/edgenova/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/reviews/guangnianti/",
+      "canonical": "https://tiziguan.club/reviews/guangnianti/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/reviews/",
+      "canonical": "https://tiziguan.club/reviews/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/reviews/jilianyun/",
+      "canonical": "https://tiziguan.club/reviews/jilianyun/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/reviews/kexinyun/",
+      "canonical": "https://tiziguan.club/reviews/kexinyun/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/reviews/kuaili/",
+      "canonical": "https://tiziguan.club/reviews/kuaili/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/reviews/sujie/",
+      "canonical": "https://tiziguan.club/reviews/sujie/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/terms/",
+      "canonical": "https://tiziguan.club/terms/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/tizi-baike/diannao-tizi-zhinan/",
+      "canonical": "https://tiziguan.club/tizi-baike/diannao-tizi-zhinan/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/tizi-baike/",
+      "canonical": "https://tiziguan.club/tizi-baike/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/tizi-baike/mianfei-tizi-fengxian/",
+      "canonical": "https://tiziguan.club/tizi-baike/mianfei-tizi-fengxian/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/tizi-baike/pianyi-wending-tizi/",
+      "canonical": "https://tiziguan.club/tizi-baike/pianyi-wending-tizi/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/tizi-baike/shouji-tizi-zhinan/",
+      "canonical": "https://tiziguan.club/tizi-baike/shouji-tizi-zhinan/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/tizi-baike/vpn-tizi-qubie/",
+      "canonical": "https://tiziguan.club/tizi-baike/vpn-tizi-qubie/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/tizi-baike/xiaobai-tizi-rumen/",
+      "canonical": "https://tiziguan.club/tizi-baike/xiaobai-tizi-rumen/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/tizi-tuijian/",
+      "canonical": "https://tiziguan.club/tizi-tuijian/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/troubleshooting/clash-peizhi-cuowu/",
+      "canonical": "https://tiziguan.club/troubleshooting/clash-peizhi-cuowu/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/troubleshooting/dingyue-shibai-gengxin/",
+      "canonical": "https://tiziguan.club/troubleshooting/dingyue-shibai-gengxin/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/troubleshooting/",
+      "canonical": "https://tiziguan.club/troubleshooting/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/troubleshooting/jiedian-bu-xianshi/",
+      "canonical": "https://tiziguan.club/troubleshooting/jiedian-bu-xianshi/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/troubleshooting/lianshang-dabukai-wangye/",
+      "canonical": "https://tiziguan.club/troubleshooting/lianshang-dabukai-wangye/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/troubleshooting/shouji-dingyue-shibai/",
+      "canonical": "https://tiziguan.club/troubleshooting/shouji-dingyue-shibai/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/troubleshooting/sudu-man-yanchi-gao/",
+      "canonical": "https://tiziguan.club/troubleshooting/sudu-man-yanchi-gao/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/troubleshooting/wufa-lianjie-chaoshi/",
+      "canonical": "https://tiziguan.club/troubleshooting/wufa-lianjie-chaoshi/",
+      "lastmod": "2026-11-28"
+    }
+  ]
+}
