@@ -1,7 +1,7 @@
 {
   "domain": "https://tiziguan.club",
   "updatedAt": "2026-11-28",
-  "totalPublicPages": 116,
+  "totalPublicPages": 117,
   "urls": [
     {
       "path": "/about/",
@@ -216,6 +216,11 @@
     {
       "path": "/clients/android/",
       "canonical": "https://tiziguan.club/clients/android/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/clients/clash-verge-fenliu-guize-jiaocheng/",
+      "canonical": "https://tiziguan.club/clients/clash-verge-fenliu-guize-jiaocheng/",
       "lastmod": "2026-11-28"
     },
     {
