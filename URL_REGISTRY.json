@@ -1,7 +1,7 @@
 {
   "domain": "https://tiziguan.club",
   "updatedAt": "2026-11-28",
-  "totalPublicPages": 117,
+  "totalPublicPages": 118,
   "urls": [
     {
       "path": "/about/",
@@ -36,6 +36,11 @@
     {
       "path": "/ai-jiaocheng/claude-daima-gongzuoliu/",
       "canonical": "https://tiziguan.club/ai-jiaocheng/claude-daima-gongzuoliu/",
+      "lastmod": "2026-11-28"
+    },
+    {
+      "path": "/ai-jiaocheng/claude-projects-changwendang-gongzuoliu/",
+      "canonical": "https://tiziguan.club/ai-jiaocheng/claude-projects-changwendang-gongzuoliu/",
       "lastmod": "2026-11-28"
     },
     {
